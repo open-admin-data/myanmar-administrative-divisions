@@ -16,11 +16,12 @@ Licensed under CC-BY-4.0. Browse the hierarchy through GitHub's folder navigatio
 | Postal Codes | ✅ Included (ward/village tract level) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-09-02 |
+| Last Updated | 2026-09-08 |
 | Website | [openadmindata.org/mm](https://openadmindata.org/mm/) |
 | API | [openadmindata.org/api/mm](https://openadmindata.org/api/mm/) |
 | Flag | [PNG](https://onlygames.me/flags-png/mm/) · [CDN](https://www.freeflags.org/cdn/) · [CSS](https://www.freeflags.org/css/) · [Collections](https://www.freeflags.org/collections/) |
 | National Anthem | [🎵 Listen & Download Myanmar National Anthem MP3](https://onlygames.me/national-anthems/mm/) |
+| Statistics | [GDP](https://nationdata.org/gdp/country/mmr) · [Population](https://nationdata.org/population/country/mmr) — via [NationData.org](https://nationdata.org) |
 
 ## Browse by State/Region
 
